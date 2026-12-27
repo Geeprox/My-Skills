@@ -1,4 +1,4 @@
 interface:
-  display_name: "Xunbo Writing Style"
-  short_description: "Concrete Chinese observations and playful turns in Xunbo's voice."
-  default_prompt: "Use $xunbo-writing-style to draft or revise a Chinese post about my topic, preserving the facts and choosing a natural length and form."
+  display_name: "勋博写作风格"
+  short_description: "从零散素材找出想说的那一点，按勋博的语气写中文短帖、随笔或轻改原稿。"
+  default_prompt: "用 $xunbo-writing-style 从我给的素材里挑一个值得跟朋友讲的角度，按我的口吻直接写成一条朋友圈。"
